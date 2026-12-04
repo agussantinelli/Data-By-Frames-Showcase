@@ -16,7 +16,7 @@ export default function DemoTabs({
   t,
   onSelectDemo,
   onChangeView,
-}: Props) {
+}: Readonly<Props>) {
   return (
     <div className="showcase-toolbar">
       <div className="mode-tabs" role="tablist" aria-label="Demo modes">

@@ -4,7 +4,7 @@ interface Props {
   t: SiteTranslation;
 }
 
-export default function Hero({ t }: Props) {
+export default function Hero({ t }: Readonly<Props>) {
   return (
     <section className="hero">
       <div className="hero-pill">
@@ -20,8 +20,8 @@ export default function Hero({ t }: Props) {
       <p>{t.heroIntro}</p>
 
       <div className="hero-stats">
-        {t.stats.map((stat, idx) => (
-          <div key={idx} className="stat-chip">
+        {t.stats.map((stat) => (
+          <div key={`${stat.accent ?? ''}-${stat.text}`} className="stat-chip">
             {stat.accent && <span>{stat.accent}</span>}
             {stat.accent && stat.text ? ' ' : ''}
             {stat.text}

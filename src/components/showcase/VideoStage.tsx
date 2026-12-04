@@ -9,7 +9,7 @@ interface Props {
   t: SiteTranslation;
 }
 
-export default function VideoStage({ demo, videoSrc, t }: Props) {
+export default function VideoStage({ demo, videoSrc, t }: Readonly<Props>) {
   const [isPlaying, setIsPlaying] = useState(true);
   const [isMuted, setIsMuted] = useState(true);
   const [speed, setSpeed] = useState<number>(1);
@@ -47,7 +47,7 @@ export default function VideoStage({ demo, videoSrc, t }: Props) {
       <div className="video-hud-bar">
         <span className="hud-live">
           <span className="brand-dot" style={{ width: 8, height: 8 }} />
-          {t.liveDemo} // {demo.id.toUpperCase()}
+          {`${t.liveDemo} // ${demo.id.toUpperCase()}`}
         </span>
         <span className="mono" style={{ color: '#94a3b8' }}>
           {t.keysHint}

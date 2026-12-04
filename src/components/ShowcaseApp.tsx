@@ -8,7 +8,7 @@ interface Props {
   baseUrl: string;
 }
 
-export default function ShowcaseApp({ baseUrl }: Props) {
+export default function ShowcaseApp({ baseUrl }: Readonly<Props>) {
   const { lang, setLang, t } = useLanguage();
 
   return (

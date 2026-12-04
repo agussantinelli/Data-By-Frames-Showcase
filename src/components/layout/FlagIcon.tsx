@@ -4,7 +4,7 @@ interface Props {
   code: LangCode;
 }
 
-export default function FlagIcon({ code }: Props) {
+export default function FlagIcon({ code }: Readonly<Props>) {
   switch (code) {
     case 'en':
       return (

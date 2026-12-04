@@ -16,7 +16,7 @@ function resolveVideoSrc(baseUrl: string, file: string): string {
   return `${cleanBase}/videos/${file}`;
 }
 
-export default function ShowcasePlayer({ baseUrl, t }: Props) {
+export default function ShowcasePlayer({ baseUrl, t }: Readonly<Props>) {
   const [activeId, setActiveId] = useState<DemoItem['id']>('sports');
   const [viewMode, setViewMode] = useState<'focus' | 'grid'>('focus');
 

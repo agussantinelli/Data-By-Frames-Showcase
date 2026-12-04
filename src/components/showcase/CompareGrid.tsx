@@ -7,7 +7,7 @@ interface Props {
   onOpenFocus: (id: DemoItem['id']) => void;
 }
 
-export default function CompareGrid({ t, resolveSrc, onOpenFocus }: Props) {
+export default function CompareGrid({ t, resolveSrc, onOpenFocus }: Readonly<Props>) {
   return (
     <div className="compare-grid">
       {DEMOS.map((demo) => {
@@ -17,9 +17,7 @@ export default function CompareGrid({ t, resolveSrc, onOpenFocus }: Props) {
             <video src={resolveSrc(demo.videoFile)} controls autoPlay loop muted playsInline />
             <div className="compare-body">
               <span className="badge-neon">{copy.badge}</span>
-              <h3>
-                {demo.code} // {copy.title}
-              </h3>
+              <h3>{`${demo.code} // ${copy.title}`}</h3>
               <p>{copy.summary}</p>
               <button
                 className="ctrl-btn"

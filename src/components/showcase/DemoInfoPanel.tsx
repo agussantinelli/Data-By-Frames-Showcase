@@ -5,7 +5,7 @@ interface Props {
   copy: DemoTranslation;
 }
 
-export default function DemoInfoPanel({ copy }: Props) {
+export default function DemoInfoPanel({ copy }: Readonly<Props>) {
   return (
     <aside className="info-panel">
       <div>

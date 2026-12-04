@@ -7,13 +7,13 @@ interface Props {
   onChangeLang: (lang: LangCode) => void;
 }
 
-export default function Header({ lang, languageAria, onChangeLang }: Props) {
+export default function Header({ lang, languageAria, onChangeLang }: Readonly<Props>) {
   return (
     <header className="container topbar">
       <div className="brand">
         <span className="brand-dot" aria-hidden="true" />
         <span>
-          DATA BY FRAMES <span className="neon-text">// SHOWCASE</span>
+          DATA BY FRAMES <span className="neon-text">{'// SHOWCASE'}</span>
         </span>
       </div>
 

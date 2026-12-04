@@ -9,7 +9,7 @@ interface Props {
   onChange: (lang: LangCode) => void;
 }
 
-export default function LanguageSelector({ lang, ariaLabel, onChange }: Props) {
+export default function LanguageSelector({ lang, ariaLabel, onChange }: Readonly<Props>) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement | null>(null);
   const current = LANGUAGES.find((item) => item.code === lang) ?? LANGUAGES[0];
