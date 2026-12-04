@@ -1,23 +1,23 @@
 import { CheckCircle2 } from 'lucide-react';
-import type { DemoItem } from '../../data/demos';
+import type { DemoTranslation } from '../../translations/translations';
 
 interface Props {
-  demo: DemoItem;
+  copy: DemoTranslation;
 }
 
-export default function DemoInfoPanel({ demo }: Props) {
+export default function DemoInfoPanel({ copy }: Props) {
   return (
     <aside className="info-panel">
       <div>
-        <span className="badge-neon">{demo.badge}</span>
-        <h2>{demo.title}</h2>
-        <p className="info-subtitle">{demo.subtitle}</p>
+        <span className="badge-neon">{copy.badge}</span>
+        <h2>{copy.title}</h2>
+        <p className="info-subtitle">{copy.subtitle}</p>
       </div>
 
-      <p className="info-summary">{demo.summary}</p>
+      <p className="info-summary">{copy.summary}</p>
 
       <div className="kpi-grid">
-        {demo.metrics.map((m) => (
+        {copy.metrics.map((m) => (
           <div key={m.label} className="kpi-box">
             <div className="kpi-label">{m.label}</div>
             <div className="kpi-value">{m.value}</div>
@@ -26,7 +26,7 @@ export default function DemoInfoPanel({ demo }: Props) {
       </div>
 
       <ul className="highlights-list">
-        {demo.highlights.map((item) => (
+        {copy.highlights.map((item) => (
           <li key={item}>
             <CheckCircle2 size={15} />
             <span>{item}</span>

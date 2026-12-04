@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { DEMOS, type DemoItem } from '../../data/demos';
+import type { SiteTranslation } from '../../translations/translations';
 import CompareGrid from './CompareGrid';
 import DemoInfoPanel from './DemoInfoPanel';
 import DemoTabs from './DemoTabs';
@@ -7,6 +8,7 @@ import VideoStage from './VideoStage';
 
 interface Props {
   baseUrl: string;
+  t: SiteTranslation;
 }
 
 function resolveVideoSrc(baseUrl: string, file: string): string {
@@ -14,7 +16,7 @@ function resolveVideoSrc(baseUrl: string, file: string): string {
   return `${cleanBase}/videos/${file}`;
 }
 
-export default function ShowcasePlayer({ baseUrl }: Props) {
+export default function ShowcasePlayer({ baseUrl, t }: Props) {
   const [activeId, setActiveId] = useState<DemoItem['id']>('sports');
   const [viewMode, setViewMode] = useState<'focus' | 'grid'>('focus');
 
@@ -40,10 +42,11 @@ export default function ShowcasePlayer({ baseUrl }: Props) {
   }, [activeId]);
 
   return (
-    <section className="showcase-wrap" aria-label="Demostraciones interactivas">
+    <section className="showcase-wrap" aria-label="Interactive demos">
       <DemoTabs
         activeId={activeId}
         viewMode={viewMode}
+        t={t}
         onSelectDemo={setActiveId}
         onChangeView={setViewMode}
       />
@@ -53,11 +56,13 @@ export default function ShowcasePlayer({ baseUrl }: Props) {
           <VideoStage
             demo={activeDemo}
             videoSrc={resolveVideoSrc(baseUrl, activeDemo.videoFile)}
+            t={t}
           />
-          <DemoInfoPanel demo={activeDemo} />
+          <DemoInfoPanel copy={t.demos[activeDemo.id]} />
         </div>
       ) : (
         <CompareGrid
+          t={t}
           resolveSrc={(file) => resolveVideoSrc(baseUrl, file)}
           onOpenFocus={(id) => {
             setActiveId(id);

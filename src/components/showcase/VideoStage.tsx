@@ -1,13 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { Maximize2, Pause, Play, Volume2, VolumeX } from 'lucide-react';
 import type { DemoItem } from '../../data/demos';
+import type { SiteTranslation } from '../../translations/translations';
 
 interface Props {
   demo: DemoItem;
   videoSrc: string;
+  t: SiteTranslation;
 }
 
-export default function VideoStage({ demo, videoSrc }: Props) {
+export default function VideoStage({ demo, videoSrc, t }: Props) {
   const [isPlaying, setIsPlaying] = useState(true);
   const [isMuted, setIsMuted] = useState(true);
   const [speed, setSpeed] = useState<number>(1);
@@ -45,10 +47,10 @@ export default function VideoStage({ demo, videoSrc }: Props) {
       <div className="video-hud-bar">
         <span className="hud-live">
           <span className="brand-dot" style={{ width: 8, height: 8 }} />
-          LIVE DEMO // {demo.id.toUpperCase()}
+          {t.liveDemo} // {demo.id.toUpperCase()}
         </span>
         <span className="mono" style={{ color: '#94a3b8' }}>
-          Teclas 1-3 o ← →
+          {t.keysHint}
         </span>
       </div>
 
@@ -71,11 +73,11 @@ export default function VideoStage({ demo, videoSrc }: Props) {
         <div className="ctrl-group">
           <button className="ctrl-btn" onClick={togglePlay}>
             {isPlaying ? <Pause size={13} /> : <Play size={13} />}
-            {isPlaying ? 'Pausa' : 'Play'}
+            {isPlaying ? t.pause : t.play}
           </button>
           <button className="ctrl-btn" onClick={() => setIsMuted((m) => !m)}>
             {isMuted ? <VolumeX size={13} /> : <Volume2 size={13} />}
-            {isMuted ? 'Muted' : 'Audio'}
+            {isMuted ? t.muted : t.audio}
           </button>
         </div>
 
@@ -89,7 +91,7 @@ export default function VideoStage({ demo, videoSrc }: Props) {
               {rate}x
             </button>
           ))}
-          <button className="ctrl-btn" onClick={handleFullscreen} title="Pantalla completa">
+          <button className="ctrl-btn" onClick={handleFullscreen} title={t.fullscreenTitle}>
             <Maximize2 size={13} />
           </button>
         </div>

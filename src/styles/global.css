@@ -78,6 +78,8 @@ a {
 
 /* Header */
 .topbar {
+  position: relative;
+  z-index: 50;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -115,6 +117,128 @@ a {
   align-items: center;
   gap: 0.75rem;
   flex-wrap: wrap;
+}
+
+/* Language combo selector */
+.lang-combo {
+  position: relative;
+  z-index: 30;
+}
+
+.lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.52rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(15, 22, 27, 0.85);
+  color: var(--white);
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.lang-trigger:hover,
+.lang-trigger.open {
+  border-color: var(--neon-border);
+  background: rgba(57, 255, 20, 0.07);
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.14);
+}
+
+.lang-globe {
+  color: var(--neon);
+  flex-shrink: 0;
+}
+
+.lang-flag {
+  width: 20px;
+  height: 14px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+
+.lang-short {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--neon);
+  font-weight: 700;
+}
+
+.lang-label {
+  color: var(--white);
+}
+
+.lang-chevron {
+  color: var(--text-muted);
+  transition: transform 0.18s ease;
+}
+
+.lang-chevron.rotated {
+  transform: rotate(180deg);
+  color: var(--neon);
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  min-width: 170px;
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  border-radius: 12px;
+  background: #0a0f13;
+  border: 1px solid var(--neon-border);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.75), 0 0 24px rgba(57, 255, 20, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.lang-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.65rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.83rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.lang-option:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--white);
+}
+
+.lang-option.selected {
+  background: var(--neon-soft);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.lang-option-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--neon);
+  width: 1.5rem;
+  flex-shrink: 0;
+}
+
+.lang-option-name {
+  flex: 1;
+}
+
+.lang-check {
+  color: var(--neon);
+  flex-shrink: 0;
 }
 
 .btn-outline,
@@ -711,5 +835,8 @@ a {
   }
   .mode-tab {
     flex: 1 1 100%;
+  }
+  .lang-label {
+    display: none;
   }
 }

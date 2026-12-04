@@ -1,57 +1,13 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import Header from "../components/Header.astro";
-import Footer from "../components/Footer.astro";
-import ShowcasePlayer from "../components/showcase/ShowcasePlayer";
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ShowcaseApp from '../components/ShowcaseApp';
 
 const baseUrl = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout
-  title="Data By Frames - Showcase"
-  description="Demos interactivas en vivo de Data By Frames: analítica de fútbol, tráfico urbano con reportes PDF y flujo retail en tienda."
+  title="Data By Frames — Real-Time Computer Vision Showcase"
+  description="Live interactive demos of Data By Frames: broadcast football analytics, urban traffic telemetry with PDF reports, and retail store doorway flow."
 >
-  <Header />
-
-  <main class="container">
-    <section class="hero">
-      <div class="hero-pill">
-        <span>●</span>
-        <span>Computer Vision · AI Analytics · Real-Time Showcase</span>
-      </div>
-
-      <h1>
-        Píxeles crudos convertidos en{" "}
-        <span class="neon-text">datos en tiempo real.</span>
-      </h1>
-
-      <p>
-        <strong>Data By Frames</strong> nació de querer entender cómo funcionan
-        la detección de objetos y el tracking multi-objeto por dentro, sin
-        depender de cajas negras. Diseñé un motor propio capaz de analizar video
-        en vivo a velocidad real <code>1.0x</code> en hardware cotidiano y
-        extraer métricas accionables en tres escenarios reales: fútbol
-        broadcast, tráfico urbano y flujo de clientes en tienda.
-      </p>
-
-      <div class="hero-stats">
-        <div class="stat-chip">
-          <span>3</span> Dominios en vivo
-        </div>
-        <div class="stat-chip">
-          <span>1.0x</span> Fluidez en tiempo real
-        </div>
-        <div class="stat-chip">
-          <span>Sports · Traffic · Retail</span>
-        </div>
-        <div class="stat-chip">
-          <span>Hardware cotidiano</span> Sin GPU dedicada
-        </div>
-      </div>
-    </section>
-
-    <ShowcasePlayer client:load baseUrl={baseUrl} />
-  </main>
-
-  <Footer />
+  <ShowcaseApp client:load baseUrl={baseUrl} />
 </BaseLayout>
