@@ -1,4 +1,4 @@
-<h1 align="center">📊 Data By Frames — Showcase</h1>
+<h1 align="center">📊 Data By Frames - Showcase</h1>
 
 <div align="center">
   <a href="https://github.com/agussantinelli" target="_blank">
