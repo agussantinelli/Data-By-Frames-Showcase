@@ -1,0 +1,77 @@
+{
+  "htmlLang": "pt",
+  "heroPill": "Computer Vision · AI Analytics · Real-Time Showcase",
+  "heroTitleStart": "Pixels brutos transformados em ",
+  "heroTitleAccent": "dados em tempo real.",
+  "heroIntro": "Data By Frames nasceu da vontade de entender como a detecção de objetos e o tracking multi-objeto funcionam por dentro, sem depender de caixas-pretas. Criei um motor próprio capaz de analisar vídeo ao vivo em velocidade real 1.0x em hardware comum e extrair métricas acionáveis em três cenários reais: futebol broadcast, tráfego urbano e fluxo em loja.",
+  "stats": [
+    { "accent": "3", "text": "Domínios ao vivo" },
+    { "accent": "1.0x", "text": "Fluidez em tempo real" },
+    { "accent": "Sports · Traffic · Retail", "text": "" },
+    { "accent": "Hardware comum", "text": "Sem GPU dedicada" }
+  ],
+  "viewFocus": "Foco",
+  "viewGrid": "3 Vídeos",
+  "liveDemo": "DEMO AO VIVO",
+  "keysHint": "Teclas 1-3 ou ← →",
+  "play": "Play",
+  "pause": "Pausar",
+  "muted": "Mudo",
+  "audio": "Áudio",
+  "fullscreenTitle": "Tela cheia",
+  "openFocus": "Abrir em Foco",
+  "languageAria": "Selecionar idioma",
+  "demos": {
+    "sports": {
+      "title": "Sports Analytics",
+      "subtitle": "Análise de Futebol Broadcast",
+      "badge": "ALTA COMPLEXIDADE",
+      "summary": "Segmentação automática do gramado, identificação cromática de camisas listradas, separação de árbitros, detecção de goleiros por área e rastreamento da bola em tempo real.",
+      "metrics": [
+        { "label": "Cena", "value": "Futebol Broadcast" },
+        { "label": "Tracking", "value": "Multi-objeto + Óptico" },
+        { "label": "Cadência", "value": "1.0x Tempo Real" },
+        { "label": "Papéis", "value": "Times / GOL / Árb" }
+      ],
+      "highlights": [
+        "Exclusão automática de arquibancadas e bancos",
+        "Reinício limpo em cortes de câmera e panorâmicas",
+        "Indicadores em campo, posse por equipe e dono da bola"
+      ]
+    },
+    "traffic": {
+      "title": "Urban Traffic",
+      "subtitle": "Telemetria Viária e Relatórios",
+      "badge": "TELEMETRIA + PDF",
+      "summary": "Contagem classificada por tipo de veículo, identificação de cor, alertas de veículos parados ou na contramão, estimativa de velocidade e geração de relatórios executivos.",
+      "metrics": [
+        { "label": "Classificação", "value": "Multiclasse" },
+        { "label": "Velocidade", "value": "Estimativa km/h" },
+        { "label": "Alertas", "value": "Parado / Contramão" },
+        { "label": "Exportação", "value": "Relatório PDF + Gráficos" }
+      ],
+      "highlights": [
+        "Balanço direcional e fluxo de veículos por minuto",
+        "Indicador dinâmico do nível de congestionamento ao vivo",
+        "Relatórios executivos multipágina com gráficos estatísticos"
+      ]
+    },
+    "retail": {
+      "title": "Retail Store",
+      "subtitle": "Fluxo de Entrada e Permanência",
+      "badge": "FLUXO EM LOJA",
+      "summary": "Detecção de pessoas na linha da porta, filtragem de caixas duplicadas na entrada, contagem bidirecional de entradas/saídas, ocupação atual e tempo de permanência.",
+      "metrics": [
+        { "label": "Detecção", "value": "Cruzamento na porta" },
+        { "label": "Estabilidade", "value": "Filtro anti-duplicados" },
+        { "label": "KPIs", "value": "Entradas / Saídas" },
+        { "label": "Permanência", "value": "Tempo e Pico" }
+      ],
+      "highlights": [
+        "Tracking contínuo mesmo em entradas rápidas pela porta",
+        "Descarte de falsos positivos pequenos em prateleiras",
+        "Linhas e zonas configuráveis para cada câmera da loja"
+      ]
+    }
+  }
+}

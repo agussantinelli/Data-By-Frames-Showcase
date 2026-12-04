@@ -1,0 +1,77 @@
+{
+  "htmlLang": "zh",
+  "heroPill": "计算机视觉 · AI 分析 · 实时演示",
+  "heroTitleStart": "将原始像素转化为",
+  "heroTitleAccent": "实时可量化数据。",
+  "heroIntro": "Data By Frames 源于深入探索目标检测与多目标追踪的底层原理，而非依赖黑盒封装。我在普通硬件上构建了可稳定运行 1.0x 实时视频分析的引擎，在足球转播、城市交通与零售门店三大真实场景中提取关键指标。",
+  "stats": [
+    { "accent": "3", "text": "实时场景引擎" },
+    { "accent": "1.0x", "text": "流畅实时播放" },
+    { "accent": "体育 · 交通 · 零售", "text": "" },
+    { "accent": "普通硬件", "text": "无需独立显卡" }
+  ],
+  "viewFocus": "聚焦模式",
+  "viewGrid": "三屏对比",
+  "liveDemo": "实时演示",
+  "keysHint": "快捷键 1-3 或 ← →",
+  "play": "播放",
+  "pause": "暂停",
+  "muted": "静音",
+  "audio": "声音",
+  "fullscreenTitle": "全屏",
+  "openFocus": "在聚焦模式打开",
+  "languageAria": "选择语言",
+  "demos": {
+    "sports": {
+      "title": "Sports Analytics",
+      "subtitle": "足球转播实时分析",
+      "badge": "高复杂度",
+      "summary": "自动识别球场范围、条纹球衣颜色聚类、裁判分离、禁区守门员判定以及实时足球追踪。",
+      "metrics": [
+        { "label": "场景", "value": "足球转播" },
+        { "label": "追踪", "value": "多目标 + 光流" },
+        { "label": "帧率", "value": "1.0x 实时" },
+        { "label": "角色", "value": "球队 / 门将 / 裁判" }
+      ],
+      "highlights": [
+        "自动排除看台与替补席干扰",
+        "镜头切换与平移时平滑重置状态",
+        "实时球场标注、控球率与持球球员显示"
+      ]
+    },
+    "traffic": {
+      "title": "Urban Traffic",
+      "subtitle": "城市道路遥测与报告",
+      "badge": "遥测 + PDF",
+      "summary": "多车型分类计数、车身颜色识别、静止与逆行告警、车速估算以及自动生成分析报告。",
+      "metrics": [
+        { "label": "分类", "value": "多车型识别" },
+        { "label": "车速", "value": "km/h 估算" },
+        { "label": "告警", "value": "静止 / 逆行" },
+        { "label": "导出", "value": "PDF 报告 + 图表" }
+      ],
+      "highlights": [
+        "双向车流统计与每分钟通行流量",
+        "实时动态拥堵等级指示",
+        "包含统计图表的专业多页分析报告"
+      ]
+    },
+    "retail": {
+      "title": "Retail Store",
+      "subtitle": "门店出入口客流与停留",
+      "badge": "门店客流",
+      "summary": "门店出入口门槛行人越线检测、进门重复框抑制、双向进出计数、实时在店人数与停留时长统计。",
+      "metrics": [
+        { "label": "检测", "value": "出入口越线" },
+        { "label": "稳定性", "value": "防重复框过滤" },
+        { "label": "核心指标", "value": "进入 / 离开" },
+        { "label": "停留", "value": "平均时长与峰值" }
+      ],
+      "highlights": [
+        "快速进门场景下仍保持连续 ID 追踪",
+        "过滤货架区域的小目标误检",
+        "支持按门店机位自定义检测线与区域"
+      ]
+    }
+  }
+}

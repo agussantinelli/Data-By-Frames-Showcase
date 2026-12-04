@@ -1,0 +1,77 @@
+{
+  "htmlLang": "en",
+  "heroPill": "Computer Vision · AI Analytics · Real-Time Showcase",
+  "heroTitleStart": "Raw pixels turned into ",
+  "heroTitleAccent": "real-time data.",
+  "heroIntro": "Data By Frames started from wanting to understand how object detection and multi-object tracking really work under the hood, without relying on black boxes. I engineered a custom engine capable of analyzing live video at fluid 1.0x speed on everyday hardware and extracting actionable metrics across three real-world domains: broadcast football, urban traffic, and retail store flow.",
+  "stats": [
+    { "accent": "3", "text": "Live domains" },
+    { "accent": "1.0x", "text": "Real-time playback" },
+    { "accent": "Sports · Traffic · Retail", "text": "" },
+    { "accent": "Everyday hardware", "text": "No dedicated GPU" }
+  ],
+  "viewFocus": "Focus",
+  "viewGrid": "3 Videos",
+  "liveDemo": "LIVE DEMO",
+  "keysHint": "Keys 1-3 or ← →",
+  "play": "Play",
+  "pause": "Pause",
+  "muted": "Muted",
+  "audio": "Audio",
+  "fullscreenTitle": "Fullscreen",
+  "openFocus": "Open in Focus",
+  "languageAria": "Select language",
+  "demos": {
+    "sports": {
+      "title": "Sports Analytics",
+      "subtitle": "Broadcast Football Analysis",
+      "badge": "HIGH COMPLEXITY",
+      "summary": "Automatic pitch segmentation, color-based identification of striped kits, referee separation, area-aware goalkeeper detection, and real-time ball tracking.",
+      "metrics": [
+        { "label": "Scene", "value": "Broadcast Football" },
+        { "label": "Tracking", "value": "Multi-object + Optical" },
+        { "label": "Cadence", "value": "1.0x Real-Time" },
+        { "label": "Roles", "value": "Teams / GK / Ref" }
+      ],
+      "highlights": [
+        "Automatic exclusion of stands and sidelines",
+        "Clean state reset across camera cuts and pans",
+        "On-pitch overlays, team possession, and ball owner"
+      ]
+    },
+    "traffic": {
+      "title": "Urban Traffic",
+      "subtitle": "Road Telemetry & Reports",
+      "badge": "TELEMETRY + PDF",
+      "summary": "Classified counting by vehicle type, body color identification, stopped and wrong-way alerts, speed estimation, and automated executive reporting.",
+      "metrics": [
+        { "label": "Classification", "value": "Multi-class" },
+        { "label": "Speed", "value": "km/h Estimation" },
+        { "label": "Alerts", "value": "Stopped / Wrong Way" },
+        { "label": "Export", "value": "PDF Report + Charts" }
+      ],
+      "highlights": [
+        "Directional balance and vehicles-per-minute flow rate",
+        "Live dynamic congestion level indicator",
+        "Multi-page executive reports with statistical charts"
+      ]
+    },
+    "retail": {
+      "title": "Retail Store",
+      "subtitle": "Doorway Flow & Dwell Time",
+      "badge": "IN-STORE FLOW",
+      "summary": "Person detection across the store doorway threshold, duplicate-box filtering on entry, bidirectional IN/OUT counting, live occupancy, and dwell time.",
+      "metrics": [
+        { "label": "Detection", "value": "Doorway crossing" },
+        { "label": "Stability", "value": "Anti-duplicate filter" },
+        { "label": "KPIs", "value": "Entries / Exits" },
+        { "label": "Dwell", "value": "Avg Time & Peak" }
+      ],
+      "highlights": [
+        "Continuous tracking even on fast doorway entries",
+        "Filters out small false positives on store shelves",
+        "Configurable lines and zones for each camera angle"
+      ]
+    }
+  }
+}
